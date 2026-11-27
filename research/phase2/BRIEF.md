@@ -1,0 +1,6 @@
+# Phase 2 finalists (CEO shortlist from 40 Phase-1 ideas; see research/phase1/*.md)
+1. Managed Google Business Profile + review replies for local SMBs (convergent: 3 agents; $39-149/mo vs $399-1000 agencies)
+2. Building-permit lead feed for contractors (competitors $99-499/mo)
+3. Managed DOT/FMCSA compliance for small fleets ($150-400/mo packages)
+4. "SOC 2 lite" policy pack + security questionnaire answers for tiny startups ($99-299/mo vs Vanta ~$10k+/yr)
+5. Document/receipt chasing for small accounting firms (Dext/SparkReceipt pricing)
