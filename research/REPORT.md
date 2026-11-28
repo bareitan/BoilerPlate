@@ -98,3 +98,33 @@ Sources are WebSearch summaries; WebFetch was blocked for several key hosts; Red
 
 ## FINAL RECOMMENDATION
 Do not build anything. Spend ≤$100 and ~3 weeks running the gated paid-pilot test on the narrowed permit-lead feed, and treat the pass/fail thresholds in section 15 as binding. If it fails, test GBP/review management and then freight-invoice audit the same way, and if all three fail, conclude that none of the researched ideas clears $1,000/month net with mostly-AI operations.
+
+---
+
+# ADDENDUM — ROUND 2 (2026-11-28) — supersedes the recommendation above where they differ
+
+Reports: `research/phase3/` (permit_narrowed, freight_audit, intent_lists, coi_chasing, round2_discovery).
+
+## Round 2 results
+| Idea | Round-2 viability | Realistic net/mo (agent's own) | Key finding |
+|---|---|---|---|
+| Permit feed narrowed to downstream trades | 4.5 (5 for Austin pool) | ~$1,358 (R1 figure) | Construction Monitor already sells a "Pool Permit Intelligence" product (snippet only, no price); no evidence downstream trades pay (L) |
+| New-FMCSA-authority feed -> commercial-truck insurance agents | 5 | ~$1,300 (stretch); cons. ~$380 | Clearest buyer ROI (one policy covers months of fees); data is free/commodity ($39-129/mo rival feeds); no payer evidence (L-M) |
+| Freight/parcel invoice audit | 4 | ~$790; prob-weighted ~$370 | Refund Retriever/Shipware already serve $100K-$1M shippers; FedEx invoice access needs NDA + LOA (L-M) |
+| Managed COI chasing | 4 | ~$1,120; cons. ~$350 | Managed incumbents charge ~$13-29/vendor/yr with $10k minimums, 3-6x below our R1 assumption; free tiers cover small managers; liability vs ~$175/mo fee (L-M) |
+| Evidence-first discovery (10 new) | best 5 | n/a | Amazon FBA reimbursement recovery (Seller Repay ~$5K/mo in 2021, Amazon cut lookback to 2 months Oct 2024); data feeds; **no solo, mostly-AI business with verified >= $1,000/mo net found** (L) |
+
+Buy-vs-build: nothing under $15k found with verified net >= $1k/mo; reaching it by acquisition likely costs ~$20-45k (estimate). Not recommended.
+
+## Honest conclusion after two rounds
+- No opportunity has convincing first-hand evidence of demand. The best candidates all score 4-5/10 and sit in the same cluster: cheap SMB subscriptions or contingency services where data/software is commodity, churn is high, and customers must be won one-by-one (not "mostly AI").
+- The success criterion ("convincing evidence of demand") is **not yet met**. Desk research cannot meet it: the missing evidence (will a named buyer pay?) can only come from real outreach, which is outside this discovery phase (no spending, no building).
+- Research itself was limited: WebFetch could not reach Reddit, Indie Hackers, Hacker News search, Flippa, Acquire, Starter Story and several vendor sites. Allowing those hosts in the session network settings would let a further round gather real buyer threads and sold-business data. That is the user's call.
+
+## Revised recommendation
+Run the cheap pre-sale tests in this order (each <= ~$100, ~3 weeks, binding pass/fail), stopping at the first pass:
+1. **New-authority feed for commercial-truck insurance agents** (sample feed, 5 paid trials; pass: >=3 paid at >=$99/mo and >=2 renewals). Chosen first because value per customer is highest.
+2. **Narrowed permit feed** (Austin pool permits -> fence/paver/landscape/pool-service; check >=50 pool permits/month first; pass thresholds as in section 15).
+3. **Google Business Profile/review management** (3 paid at $79 from 50 prospects).
+If all three fail, stop: none of the researched ideas clears $1,000/month net with mostly-AI operation. Both feed ideas share data plumbing, so tests 1 and 2 can reuse one sample-production effort.
+Open prerequisite for 1 and 2: legal review of data reuse and outreach rules (unresolved).

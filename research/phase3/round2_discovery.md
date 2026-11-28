@@ -1,0 +1,35 @@
+# Round 2 Discovery (evidence-first) - 2026-11-28
+Discovery only. No code, no spend. All figures below come from WebSearch snippets; I could not open any page.
+
+## Access report
+WebFetch failed with DNS "host not allowed" for: hn.algolia.com, flippa.com, app.acquire.com, starterstory.com and starterstory.herokuapp.com, trustmrr.com, indiehackers.com. Only WebSearch snippets were usable, so every figure is a snippet quote (seller- or founder-reported, often old) and none was verified on the source page. To verify, those hosts must be allowed in the session network settings.
+
+## Headline
+Comparable businesses do make money, but the evidence rarely shows a solo AI-run business netting >= $1,000/mo. The best signals are contingency-fee recovery (Seller Repay) and B2B data businesses (Flippa). Several categories have many tiny entrants and no revenue evidence. Treat all viability scores as low confidence.
+
+## Ranked opportunities
+| # | Idea | Revenue evidence (URL) | Price point | Break-even | Automation fit | Main risk | Viability | Conf. |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Amazon FBA reimbursement recovery for a narrow seller niche, contingency fee | Starter Story: Seller Repay $5K/mo revenue, started 2018, 1 founder + 3 employees, page dated 2021 (https://www.starterstory.com/amazon-fba-reimbursement-solution). Fees quoted: 10-30%, most ~25% (https://www.threecolts.com/margin-pro/fba-reimbursement-service, https://www.pattern.com/solutions/recovery) | 20-25% of recovered | About $1,000 net at ~25% fee needs roughly $5-6k/mo recoveries across clients (my arithmetic, before costs) | High: report analysis, claim drafting | Amazon cut lost-warehouse claim lookback from 18 to 2 months from Oct 23, 2024 (podcast, https://mywifequitherjob.com/episode449/ area); crowded (Pattern, Helium10, Seller Investigators); Seller Central access/ToS | 5 | L-M |
+| 2 | Recurring B2B data feeds (marketplace/e-commerce data) sold as monitoring plus datasets | Flippa 11841050: $7,547/mo profit, 56% margin, 6 yrs, <2 h/day, ~25% of revenue recurring monitoring (https://flippa.com/11841050). Price not shown | Project and dataset based; recurring part price unknown | Unknown | Medium-high: scraping, QA | Revenue is mostly one-off projects; owner uses developers; scrapers break | 5 | L |
+| 3 | Vertical compliance/audit tool with high ARPU | BasinCheck: $1.2K MRR with 2 customers, July 2026 (https://www.indiehackers.com/product/basincheck), implies ~$600/customer (my arithmetic). Cautionary: Changeflow peaked $6.5k MRR after ~10 yrs, now $119 (https://www.indiehackers.com/product/changeflow) | ~$600/mo/customer implied | 2 customers | Medium: documents, rules, reports | Tiny sample, self-reported; liability; hard-to-reach buyers | 4.5 | L |
+| 4 | Vertical contact/lead database with weekly update | Starter Story: VC-funded startup leads $18K/yr (https://starterstory.herokuapp.com/stories/vcbacked); Fuelblock prospecting leads $2.5K/mo (https://starterstory.herokuapp.com/stories/fuelblock) | Not retrieved | Unknown | High | Stale-lead complaints; one customer threatened a chargeback; data-reuse terms | 4 | L-M |
+| 5 | Chargeback representment, pay-on-win, one merchant vertical | Chargeflow 25% fee on recovered, 600+ reviews (https://www.chargeflow.io/promotional-offer); industry 20-25% (https://redo.com/resources/articles/comparisons/chargeback-representment-pricing) | 20-25% of won | Unknown; win rates cited 12-45% | High | Well-funded rivals; no small-operator revenue found | 4 | L |
+| 6 | Proprietary market-data API plus newsletter for traders | Flippa 14748792: ask $249,000, $9,500/mo profit, 84% margin, 200 subs, 10% churn, ~2 h/wk (https://flippa.com/14748792-profitable-market-data-research-business-recurring-revenue-scalable-minimal-upkeep). My arithmetic: about $56/sub/mo | ~$56/sub implied | ~18 subs at that ARPU for $1k revenue | High | Needs unique data and credibility; regulatory (investment content) | 4 | L |
+| 7 | Company-data enrichment (CSV/API, credits) | Flippa 10976896: $1,245-1,357 MRR, $368/mo profit, 30% margin, automated, organic (https://flippa.com/10976896) | Credits | Profit only $368 on ~$1.3k MRR | High | Low margin; crowded vs Clearbit-style tools | 3.5 | M |
+| 8 | Failed-payment recovery for Stripe SaaS, performance fee | Fees 10-25% (https://www.indiehackers.com/post/show-ih-retryfix-automatically-recover-failed-stripe-payments-and-earn-10-on-everything-we-win-back-85c8132498); Stripe case: 5-10% of revenue recovered (https://stripe.com/en-cn/customers/adaptedmind) | 10-25% | Unknown | High | Many tiny entrants, free Stripe Smart Retries, no revenue shown | 3 | L |
+| 9 | Tender/bid alerts for a niche | Elevum Group: 22 subs at $10/$30/$45 (https://trustmrr.com/startup/elevum-group); ProcureTap $99 MRR (https://www.indiehackers.com/product/procuretap); OpenOpps $160/user/mo (https://www.openopps.com/pricing) | $10-160 | At most ~$1k revenue in the Elevum case | High | Low ARPU, several entrants | 3 | M |
+| 10 | Uptime/status monitoring | Hyperping $15K MRR after 7 yrs, plans from $10 (https://www.starterstory.com/hyperping-breakdown) | $10+ | Hundreds of customers | High | Slow, crowded, low ARPU | 2 | M |
+
+Also checked and not ranked: new-business-filings leads (state data $20-60 per feed, Apify actors $1.25-5 per 1,000; no revenue evidence); contingency property-tax or utility audits (no solo revenue evidence; tax-refund fee rules restrict contingency for preparers).
+
+## Buy-vs-build (assessment only)
+- Nothing found under $15k with verified net >= $1k/mo and B2B recurring revenue.
+- Microns (both already sold): form builder ask $12,000, $1,800 ARR, 11 paying (https://www.microns.io/startup-listings/online-form-builder-saas); SEO tool ask $14,000, $12,000 ARR, 155 customers (https://www.microns.io/startup-listings/all-in-one-seo-content-writing-tool). That is about $1k/mo revenue, not net.
+- Acquire: B2B content-intelligence SaaS ~$5,995 ask on $7,256 annual revenue (https://app.acquire.com/startup/jkz844e1sz-early-stage-b2b-content-intelligence-saas-5k-arr-paying-customers-clear-path-to-scale). Under $50k listings: median 1.8x profit per BigIdeasDB (https://bigideasdb.com/how-to-buy-a-saas-business, asking not closed).
+- Flippa: AI tools directory ~$1,404/mo profit, ask $20,000, 5-10 h/wk, not clearly B2B (https://flippa.com/13392265). Data subscription 10976896 at 4.4x listed profit would be about $19k (my arithmetic; price hidden).
+- Conclusion: reaching ~$1k/mo net by buying likely costs about $20-45k (estimate), above the $15k cap. Listings often show 10%+ monthly churn (39% of those disclosing, per BigIdeasDB), and sub-$15k assets often have $0 recent revenue. Hence buying is not recommended under this cap.
+
+## Takeaways
+- Closest evidence of real money: #1 (contingency recovery, though 2021 and with staff) and #2/#6 (data businesses, but with higher profit than a $1k target and unverified).
+- Zero entries have a verified solo, mostly-AI business netting $1,000/mo. Any pick still needs the pre-sale test used in earlier rounds.
