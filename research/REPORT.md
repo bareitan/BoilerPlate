@@ -166,3 +166,29 @@ Gate 0 (before anything): read the employment contract and get written HR approv
 
 **Pass:** >= 2 paid at >= ₪1,500 (>= 1 monthly) and <= 15 founder hours per bid → proceed.
 **Fail:** run the same test once on the security questionnaire desk, only with HR approval. If that also fails, conclude that none of the researched ideas meets the $1,000/month, mostly-AI bar.
+
+---
+
+# ADDENDUM — ROUND 4 (low-maintenance, no cloud) — supersedes earlier recommendations
+
+Constraints: nothing cloud-related; <= 5 founder hrs/week after setup; no sales calls or client service; customers find the product; < $2k startup. Reports: `research/phase5/`.
+
+## Results after Devil's Advocate (month-12 net: harsh / middle / optimistic)
+| Option | Month-12 net | Hrs/week | Score | Verdict |
+|---|---|---|---|---|
+| Etsy Jewish/Hebrew lifecycle & holiday templates (+ simcha budget spreadsheets) | $20-80 / $200-400 / $700-1k (peak months) | 2-5 | 4.5-5 | Best first test |
+| Shopify app for Israeli merchants | $0 / $100-300 / $600-900 | 3-8 | 4 | Only if an unserved need is found |
+| Google Workspace add-on | $0 / $20-150 / $400-600 | 1-3 | 3.5 | Park (no evidenced niche) |
+| AI-curated niche newsletter | -$40 / $50-150 / $300-500 | 3-5+ | 3 | Kill (growth now paid, ~$1.63/subscriber) |
+| Hebrew B2B directory | -$20 / $0-100 / $300-500 | 2-4 | 3 | Kill (SEO dependence after March 2026 update) |
+| Buy an existing asset | ~$22-48k purchase for $1k/mo | — | 3 (5 at ~$30k) | Not at this budget |
+
+Decisive facts (search snippets, to re-check): ~10,881 live Shopify stores in Israel (StoreLeads, Jan 2026); Shopify shipped native Hebrew RTL on 2 Oct 2026; RTL apps already crowded (RTL Tools 929 reviews at $5/mo); Google AI Overviews cut #1-result clicks ~58% and are live in Hebrew; Etsy Hebrew-name requests turn templates into custom work; Etsy fees from Israel ~20%.
+
+## Honest conclusion
+No option meeting all four constraints (low maintenance, mostly AI, <$2k, $1,000/mo net) is plausible within 12 months. The best one (Etsy Jewish/Hebrew templates) has a rough, unsupported 10-20% chance of steady $1k/mo, in months 18-36. To raise the odds, one constraint must give: more hours (e.g. the round-3 tender service), more money (buy a verified asset, ~$30k), more time (2-3 years), or a lower target.
+
+## Recommendation
+Run two free, no-build observation tests for 4 weeks; build only what passes, otherwise stop.
+1. **Etsy count:** record 20 relevant shops' lifetime sales on day 0 and day 28. Pass: median shop adds >= 25 sales, >= 2 shops under 2 years old add >= 40, and <= 3 of the 20 let buyers type Hebrew themselves. Also confirm Canva handles buyer-typed Hebrew; if not, fail.
+2. **Shopify need hunt:** inventory Hebrew/Israel apps, track whether RTL apps keep gaining reviews after native RTL, and ask in Israeli merchant communities. Pass: >= 15 merchants name the same need no decent app serves, and >= 40 waitlist sign-ups in 3 weeks.
