@@ -128,3 +128,41 @@ Run the cheap pre-sale tests in this order (each <= ~$100, ~3 weeks, binding pas
 3. **Google Business Profile/review management** (3 paid at $79 from 50 prospects).
 If all three fail, stop: none of the researched ideas clears $1,000/month net with mostly-AI operation. Both feed ideas share data plumbing, so tests 1 and 2 can reuse one sample-production effort.
 Open prerequisite for 1 and 2: legal review of data reuse and outreach rules (unresolved).
+
+---
+
+# ADDENDUM — ROUND 3 (founder-advantage framing) — supersedes earlier recommendations
+
+Founder profile: account manager at a cloud vendor, Israel-based, Hebrew/English, open to Israel/Europe.
+Reframed target: buyers already paying a human $500-2,000/mo; 1-5 customers for $1,000 net. Reports: `research/phase4/`.
+
+## Round 3 results (after Devil's Advocate)
+| Idea | Initial | After DA | Middle-case net | Harsh net | Founder hrs/mo | Employer conflict |
+|---|---|---|---|---|---|---|
+| Israeli tender (מכרזים) watch + bid drafting, small non-IT suppliers | 6 | **5** | ~$1,000-1,200 | ~$250 | 15-20 | Low-Med (only if IT/cloud tenders excluded in writing) |
+| Security questionnaire / RFP desk for SaaS vendors with SOC 2 | 7 | 4.5 | ~$1,000-1,200 | ~$310 | 15-20 | High |
+| CRM hygiene / pipeline reporting retainer | 6 | 4.5 | ~$1,000-1,200 | ~$335 | 8-10 | Low-Med |
+| EU accessibility monitoring retainer | 4 | — | — | — | — | Low |
+| Billing reconciliation for small cloud-reselling MSPs | 4 | — | — | — | — | Med-High |
+| Other cloud services (FinOps, marketplace ops, credits) | 2-3.5 | — | — | — | — | High; often given away free by vendor-funded partners |
+| Other EU regulation plays (AI Act, CSRD, CRA, DORA, e-invoicing) | 2-3 | — | — | — | — | Varies; EU 2026 omnibus delayed/shrank most obligations |
+
+Key DA findings: Vanta bundles 25-144 AI questionnaires/yr and SecurityPal (~150-200 analysts, $21M Series A) sells at ~$8-10k/yr, so the questionnaire desk's AI layer is already owned by buyers. OptiMatch's ~₪3,600/extra-response price could not be verified (site blocked). Small tender suppliers likely buy per bid, not per month. No idea has first-hand buyer evidence. Israeli .co.il/gov.il sites and Upwork were blocked; all figures there are search snippets.
+
+## Where the framing change helped
+Fewer customers needed (1-3 instead of 15-30) and a real moat appeared for the first time (legal Hebrew + phone selling, which offshore and US tools don't cover). It did not produce evidence of willingness to pay. That can now only come from the founder's own conversations.
+
+## FINAL RECOMMENDATION (all rounds)
+**Test, don't launch: Israeli tender watch + bid drafting for small non-IT suppliers.**
+
+Gate 0 (before anything): read the employment contract and get written HR approval for an outside activity that excludes IT/cloud tenders. If refused, stop; the answer across all rounds is "none".
+
+2-4 week, ~zero-cost validation:
+1. Count relevant tenders in two niches (e.g. cleaning, pest control, maintenance). Pass: >= 10/month per niche.
+2. Have AI extract the eligibility conditions from 3 closed tenders, then check by hand. Fail if any condition is missed.
+3. Phone incumbents (OptiMatch, Yifat and others) for real prices.
+4. Call ~60 past bidders (published winner lists, directories, trade associations), aiming for 20 conversations. Open with a real live tender and offer a free one-page eligibility checklist.
+5. Ask for ₪1,800 per bid or ₪1,200/month. Only payment or a signed order counts.
+
+**Pass:** >= 2 paid at >= ₪1,500 (>= 1 monthly) and <= 15 founder hours per bid → proceed.
+**Fail:** run the same test once on the security questionnaire desk, only with HR approval. If that also fails, conclude that none of the researched ideas meets the $1,000/month, mostly-AI bar.
